@@ -1,0 +1,24 @@
+SKAITUKAS – naršyklės versija
+=============================
+
+Kaip paleisti
+1. Išarchyvuokite (išskleiskite) šį aplanką.
+2. Dukart spustelėkite failą index.html – jis atsidarys naršyklėje.
+3. Paspauskite „Pradėti“.
+
+Nieko diegti nereikia, internetas nebūtinas (išskyrus Edge natūralius balsus, žr. žemiau).
+Visa programa yra viename faile index.html – jį galima nukopijuoti į USB raktą ar telefoną.
+
+Balsas
+- Geriausia naudoti Microsoft Edge (Windows). Jame paprastai yra natūralūs lietuviški
+  balsai „Ona“ ir „Leonas“ (jiems reikia interneto).
+- Android telefone – Chrome. Jei balso nėra: Nustatymai → Sistema → Kalbos →
+  Teksto į kalbą išvestis → „Google kalbos paslaugos“ → įdiekite lietuvių kalbą.
+- Jei kompiuteryje įdiegti LIEPA balsai (Regina, Edvardas), Edge ir Chrome juos taip pat mato.
+- Balsą ir veikėją galima pasirinkti „Nustatymuose“ (⚙️).
+
+Pastabos
+- Nustatymai ir žvaigždutės saugomi naršyklėje. Jei failą perkelsite į kitą vietą,
+  pažanga prasidės iš naujo.
+- Firefox kartais neišsaugo nustatymų atidarius failą tiesiai iš disko – rekomenduojame Edge arba Chrome.
+- Esc arba naršyklės mygtukas „Atgal“ grąžina į ankstesnį ekraną.
